@@ -8,7 +8,7 @@ A simple Python greeting script — my first open-source project.
 python greet.py
 ```
 
-## Requirments
+## Requirements
 
 - Python 3.8+
 
