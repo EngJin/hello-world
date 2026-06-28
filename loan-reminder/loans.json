@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Car Loan - Maybank",
+    "amount": 50000,
+    "start_date": "2026-01-15",
+    "frequency": "monthly",
+    "remind_days_before": 3,
+    "phone": "+60123456789",
+    "channel": ["whatsapp", "popup"]
+  }
+]
